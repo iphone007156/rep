@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proekt X - Dynamic Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Пользовательский курсор -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Заголовок -->
+    <header class="header">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">Proekt X</span>
+                <div class="logo-accent"></div>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active" data-i18n="nav.home">Главная</a></li>
+                    <li><a href="#projects" class="nav-link" data-i18n="nav.projects">Проекты</a></li>
+                    <li><a href="#skills" class="nav-link" data-i18n="nav.skills">Навыки</a></li>
+                    <li><a href="#about" class="nav-link" data-i18n="nav.about">Обо мне</a></li>
+                    <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Контакт</a></li>
+                </ul>
+            </nav>
+            <div class="nav-controls">
+                <button class="theme-toggle" aria-label="Переключить тему">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="lang-toggle" aria-label="Переключить язык" data-lang-button>EN</button>
+                <button class="mobile-menu-toggle" aria-label="Открыть меню">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Основное содержимое -->
+    <main>
+        <!-- Секция «Главная» -->
+        <section id="home" class="hero">
+            <div class="hero-bg">
+                <div class="parallax-layer layer-1"></div>
+                <div class="parallax-layer layer-2"></div>
+                <div class="parallax-layer layer-3"></div>
+            </div>
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span data-i18n="hero.prefix">Crafting</span>
+                        <span class="accent-text" data-i18n="hero.accent">Digital</span>
+                        <span data-i18n="hero.suffix">Experiences</span>
+                    </h1>
+                    <p class="hero-subtitle" data-i18n="hero.subtitle">
+                        Frontend Developer & UI/UX Designer specializing in high-performance, accessible web applications
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">
+                            <span data-i18n="hero.cta.work">Мои работы</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span data-i18n="hero.cta.contact">Связаться</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="floating-elements">
+                        <div class="floating-element elem-1">
+                            <i class="fab fa-react"></i>
+                        </div>
+                        <div class="floating-element elem-2">
+                            <i class="fab fa-js-square"></i>
+                        </div>
+                        <div class="floating-element elem-3">
+                            <i class="fab fa-css3-alt"></i>
+                        </div>
+                        <div class="floating-element elem-4">
+                            <i class="fab fa-html5"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="scroll-mouse">
+                    <div class="scroll-wheel"></div>
+                </div>
+                <span data-i18n="hero.scroll">Прокрутите вниз</span>
+            </div>
+        </section>
+
+        <!-- Секция «Проекты» -->
+        <section id="projects" class="projects">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-i18n="projects.title">Лучшие проекты</h2>
+                    <p class="section-subtitle" data-i18n="projects.subtitle">Примеры моих последних работ и креативных решений</p>
+                </div>
+                <div class="filter-controls">
+                    <button class="filter-btn active" data-filter="all" data-i18n="filter.all">Все</button>
+                    <button class="filter-btn" data-filter="web" data-i18n="filter.web">Веб-приложения</button>
+                    <button class="filter-btn" data-filter="mobile" data-i18n="filter.mobile">Мобильные</button>
+                    <button class="filter-btn" data-filter="design" data-i18n="filter.design">Дизайн</button>
+                </div>
+                <div class="projects-grid">
+                    <div class="project-card" data-category="web">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop" alt="Платформа e-commerce">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link" aria-label="Посмотреть демо">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                    <a href="#" class="project-link" aria-label="Посмотреть код">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 data-i18n="project1.title">Платформа e-commerce</h3>
+                            <p data-i18n="project1.description">Полноценное e-commerce решение на React, Node.js и Stripe</p>
+                            <div class="project-tech">
+                                <span>React</span>
+                                <span>Node.js</span>
+                                <span>MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card" data-category="mobile">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=400&h=300&fit=crop" alt="Приложение для фитнеса">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link" aria-label="Посмотреть демо">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                    <a href="#" class="project-link" aria-label="Посмотреть код">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 data-i18n="project2.title">Приложение для фитнеса</h3>
+                            <p data-i18n="project2.description">Кроссплатформенное мобильное приложение для отслеживания тренировок и питания</p>
+                            <div class="project-tech">
+                                <span>React Native</span>
+                                <span>Firebase</span>
+                                <span>Redux</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card" data-category="design">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?w=400&h=300&fit=crop" alt="Дизайн фирменного стиля">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link" aria-label="Посмотреть кейс">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 data-i18n="project3.title">Дизайн бренда</h3>
+                            <p data-i18n="project3.description">Полный фирменный стиль для технологичного стартапа: логотип, палитра и гайдлайн</p>
+                            <div class="project-tech">
+                                <span>Figma</span>
+                                <span>Illustrator</span>
+                                <span>Photoshop</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card" data-category="web">
+                        <div class="project-image">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop" alt="Аналитическая панель">
+                            <div class="project-overlay">
+                                <div class="project-links">
+                                    <a href="#" class="project-link" aria-label="Посмотреть демо">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                    <a href="#" class="project-link" aria-label="Посмотреть код">
+                                        <i class="fab fa-github"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3 data-i18n="project4.title">Аналитическая панель</h3>
+                            <p data-i18n="project4.description">Панель визуализации данных в реальном времени с интерактивными отчетами</p>
+                            <div class="project-tech">
+                                <span>D3.js</span>
+                                <span>Vue.js</span>
+                                <span>Python</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция «Навыки» -->
+        <section id="skills" class="skills">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-i18n="skills.title">Технические навыки</h2>
+                    <p class="section-subtitle" data-i18n="skills.subtitle">Технологии и инструменты, с которыми я работаю</p>
+                </div>
+                <div class="skills-content">
+                    <div class="skills-visual">
+                        <svg class="skills-svg" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <radialGradient id="skillGradient" cx="50%" cy="50%" r="50%">
+                                    <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#090979;stop-opacity:1" />
+                                </radialGradient>
+                            </defs>
+                            <circle cx="200" cy="200" r="150" fill="none" stroke="url(#skillGradient)" stroke-width="2" class="skill-circle">
+                                <animate attributeName="r" values="0;150;0" dur="4s" repeatCount="indefinite"/>
+                            </circle>
+                            <circle cx="200" cy="200" r="100" fill="none" stroke="url(#skillGradient)" stroke-width="1" opacity="0.7">
+                                <animate attributeName="r" values="0;100;0" dur="3s" repeatCount="indefinite" begin="0.5s"/>
+                            </circle>
+                            <circle cx="200" cy="200" r="50" fill="none" stroke="url(#skillGradient)" stroke-width="1" opacity="0.5">
+                                <animate attributeName="r" values="0;50;0" dur="2s" repeatCount="indefinite" begin="1s"/>
+                            </circle>
+                        </svg>
+                        <div class="skill-icons">
+                            <div class="skill-icon" data-skill="react">
+                                <i class="fab fa-react"></i>
+                                <span>React</span>
+                            </div>
+                            <div class="skill-icon" data-skill="js">
+                                <i class="fab fa-js-square"></i>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="skill-icon" data-skill="css">
+                                <i class="fab fa-css3-alt"></i>
+                                <span>CSS3</span>
+                            </div>
+                            <div class="skill-icon" data-skill="html">
+                                <i class="fab fa-html5"></i>
+                                <span>HTML5</span>
+                            </div>
+                            <div class="skill-icon" data-skill="node">
+                                <i class="fab fa-node-js"></i>
+                                <span>Node.js</span>
+                            </div>
+                            <div class="skill-icon" data-skill="python">
+                                <i class="fab fa-python"></i>
+                                <span>Python</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skills-list">
+                        <div class="skill-category">
+                            <h3 data-i18n="skills.category.frontend">Frontend</h3>
+                            <div class="skill-item">
+                                <span class="skill-name" data-i18n="skills.skill.react">React/Vue.js</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name" data-i18n="skills.skill.js">JavaScript/TypeScript</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name" data-i18n="skills.skill.css">CSS/SCSS</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 95%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h3 data-i18n="skills.category.backend">Backend</h3>
+                            <div class="skill-item">
+                                <span class="skill-name" data-i18n="skills.skill.nodejs">Node.js/Express</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name" data-i18n="skills.skill.python">Python/Django</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 80%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name" data-i18n="skills.skill.db">Databases</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 85%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h3 data-i18n="skills.category.design">Design</h3>
+                            <div class="skill-item">
+                                <span class="skill-name" data-i18n="skills.skill.figma">Figma/Adobe XD</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name" data-i18n="skills.skill.uiux">UI/UX Design</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name" data-i18n="skills.skill.prototype">Прототипирование</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция «Обо мне» -->
+        <section id="about" class="about">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2 data-i18n="about.title">Обо мне</h2>
+                        <p data-i18n="about.paragraph1">
+                            Я увлеченный frontend-разработчик и UI/UX дизайнер с более чем 5-летним опытом
+                            создания цифровых продуктов. Я специализируюсь на разработке высокопроизводительных,
+                            доступных веб-приложений с использованием современных технологий и лучших практик.
+                        </p>
+                        <p data-i18n="about.paragraph2">
+                            Мой подход сочетает техническую экспертизу и креативное мышление для создания
+                            решений, которые не только красиво выглядят, но и обеспечивают исключительный
+                            пользовательский опыт. Я верю в написание чистого, поддерживаемого кода и слежу за
+                            последними трендами в веб-разработке.
+                        </p>
+                        <div class="about-stats">
+                            <div class="stat">
+                                <span class="stat-number">5+</span>
+                                <span class="stat-label" data-i18n="about.stats.projects">Завершено проектов</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">5+</span>
+                                <span class="stat-label" data-i18n="about.stats.years">Лет опыта</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">100%</span>
+                                <span class="stat-label" data-i18n="about.stats.satisfaction">Удовлетворенность клиентов</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <div class="image-container">
+                            <img src="https://github.com/iphone007156/Innokent/blob/5e4596084d61c4622c188fe40c8ff6a1b1a38875/ппп.png?raw=true" alt="Фото профиля">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция «Контакты» -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-i18n="contact.title">Связаться</h2>
+                    <p class="section-subtitle" data-i18n="contact.subtitle">Обсудим ваш следующий проект</p>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4 data-i18n="contact.email">Почта</h4>
+                                <p>innikentiy.kirensky@yandex.ru</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4 data-i18n="contact.phone">Телефон</h4>
+                                <p>+7 (924) 562-06-98</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4 data-i18n="contact.location">Локация</h4>
+                                <p>Россия, Республика Саха (Якутия), Якутск</p>
+                            </div>
+                        </div>
+                        <div class="social-links">
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                            <a href="#" aria-label="Твиттер"><i class="fab fa-twitter"></i></a>
+                            <a href="#" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+                        </div>
+                    </div>
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" required>
+                            <label for="name" data-i18n="contact.form.name">Имя</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" required>
+                            <label for="email" data-i18n="contact.form.email">Почта</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" required></textarea>
+                            <label for="message" data-i18n="contact.form.message">Сообщение</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <span data-i18n="contact.form.submit">Отправить</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-links">
+                <a href="#home" data-i18n="nav.home">Главная</a>
+                <a href="#projects" data-i18n="nav.projects">Проекты</a>
+                <a href="#skills" data-i18n="nav.skills">Навыки</a>
+                <a href="#about" data-i18n="nav.about">Обо мне</a>
+                <a href="#contact" data-i18n="nav.contact">Контакт</a>
+            </div>
+            <p data-i18n="footer.copy" style="margin-top: 20px;">© 2026 Proekt X. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <script src="script.js?t=1"></script>
+</body>
+</html>
